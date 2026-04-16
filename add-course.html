@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal courses Organizer</title>
+    <link rel="stylesheet" href="add-course.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Personal Course Organizer</div>
+        <nav>
+            <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="my-courses.html">My Courses</a></li>
+    <li><a href="add-course.html">Add Course</a></li>
+    <li><a href="contact-us.html">Contact Us</a></li>
+</ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+    <h1 class="welcome-3">Expand Your Courses Library</h1>
+    <p class="description-3">Fill In The Fields To Add A New Course</p>
+
+    <div class="add-course">
+        <form action method="get">
+            <input name="Semester" type="hidden" value="Semester 2">
+
+            <div class="form-course">
+                <label for="course">Course Name</label>
+                <input name="course" id="course" type="text" required placeholder="Choose A Course">
+            </div>
+
+            <div class="form-inst">
+                <label for="inst">Instructor</label>
+                <input name="instructor" id="inst" type="text" required placeholder="Choose An Instructor">
+            </div>
+
+            <div class="form-credh">
+                <label for="hours">Credit Hours</label>
+                <input name="credit-hours" id="hours" type="number" required value="2" min="2" max="3">
+            </div>
+
+            <div class="form-notes">
+                <label for="notes">Notes</label>
+                <textarea name="notes" id="notes" placeholder="Enter Your Notes"></textarea>
+            </div>
+
+            <input type="reset">
+            <input type="submit">
+        </form>
+    </div>
+</section>
+
+    </main>
+</body>
+</html>
